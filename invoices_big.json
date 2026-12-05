@@ -1,0 +1,75 @@
+[
+  {
+    "vendor": "ABC Traders",
+    "amount": 5000,
+    "date": "2026-11-02"
+  },
+  {
+    "vendor": "XYZ Supplies",
+    "amount": 12000,
+    "date": "2026-11-03"
+  },
+  {
+    "vendor": "Multi Marketings",
+    "amount": 8500,
+    "date": "2026-11-04"
+  },
+  {
+    "vendor": "ABC Traders",
+    "amount": 15000,
+    "date": "2026-11-06"
+  },
+  {
+    "vendor": "Blue Star Ltd",
+    "amount": 60000,
+    "date": "2026-11-07"
+  },
+  {
+    "vendor": "XYZ Supplies",
+    "amount": 7500,
+    "date": "2026-11-09"
+  },
+  {
+    "vendor": "Multi Marketings",
+    "amount": 20000,
+    "date": "2026-11-10"
+  },
+  {
+    "vendor": "ABC Traders",
+    "amount": 2500,
+    "date": "2026-11-12"
+  },
+  {
+    "vendor": "Blue Star Ltd",
+    "amount": 11000,
+    "date": "2026-11-13"
+  },
+  {
+    "vendor": "XYZ Supplies",
+    "amount": "abc",
+    "date": "2026-11-14"
+  },
+  {
+    "vendor": "Multi Marketings",
+    "date": "2026-11-15"
+  },
+  {
+    "vendor": "ABC Traders",
+    "amount": 9000,
+    "date": "2026-11-16"
+  },
+  {
+    "vendor": "Blue Star Ltd",
+    "amount": 4500,
+    "date": "2026-11-18"
+  },
+  {
+    "amount": 3000,
+    "date": "2026-11-19"
+  },
+  {
+    "vendor": "XYZ Supplies",
+    "amount": 16000,
+    "date": "2026-11-20"
+  }
+]
