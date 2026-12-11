@@ -10,10 +10,10 @@
   },
   {
     "id": 2,
-    "text": "Tax Invoice\nFrom: XYZ Supplies Pvt Ltd\nBill No 5521 dated 3 December 2026\nGrand Total: ₹ 48,750\nGST included.",
+    "text": "Tax Invoice\nFrom: XYZ Supplies Pvt Ltd\nBill No 5521\n Dated 3rd December 2026\n Grand Total: ₹ 48750\nGST included.",
     "expected": {
       "vendor": "XYZ Supplies Pvt Ltd",
-      "amount": 48750.0,
+      "amount": 48750.00,
       "date": "2026-12-03"
     }
   },

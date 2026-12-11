@@ -39,7 +39,7 @@ def ask(prompt):
         return response.choices[0].message.content
     except Exception as er:
         print("Unexpected error:", er)
-        
+
 ##PROMPT_V1 = "Extract the details from this invoice:\n\n{text}"
 
 ##PROMPT_V2 = "Extract the vendor name, total amount and invoice date from this invoice:\n\n{text}"
